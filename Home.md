@@ -39,3 +39,27 @@ Whenever you have a variable that does not change over time, it's best practice 
 const int x;
 x = 4;
 ```
+
+#### Conditional statements (`if`, `else`)
+
+##### Equality operator
+
+Make sure not to mix-up the assignment operator `=` with the equality operator `==`. The former assigns a value to a variable, while the latter compares two values. The following code does **not** do what is intended. Do you know why?
+
+```cpp
+if (x = 10)
+    std::cout << "x equals 10!";
+```
+
+> Answer: this will always print out that `x equals 10`, regardless of the value assigned to `x` previously. Indeed, by using the assignement operator `=` instead of the equality operator `==`, you indicate to the compiler that the new value for `x` is `10`. Since any number different than `0` is interpreted as `true`, the condition in the if-statement will always be satisfied.
+
+##### Checking whether a variable is between two values
+
+The following code does **not** do what is intended. Do you know why?
+
+```cpp
+if (5 < x < 10)
+    std::cout << "x is between 5 and 10.";
+```
+
+> Answer: the program will print `"x is between 5 and 10."` even if `x` is larger than `10` or smaller than `5`. For instance, if `x = 20`, the compiler will first check whether `5 < x`, which in this case evaluates to `true`. Then, it will evaluate `true < 10`. Since in C++, `true` is `1`, it will therefore evaluate `1 < 10`, which is always true. Similarly, if `x = 2`, `5 < x` evaluates to `false` (`0` in C++), and `0 < 10` is also always true. Therefore, whatever the value of `x`, the compiler will print `"x is between 5 and 10."`.
