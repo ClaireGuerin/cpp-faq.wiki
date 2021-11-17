@@ -53,6 +53,13 @@ if (x = 10)
 
 > Answer: this will always print out that `x equals 10`, regardless of the value assigned to `x` previously. Indeed, by using the assignement operator `=` instead of the equality operator `==`, you indicate to the compiler that the new value for `x` is `10`. Since any number different than `0` is interpreted as `true`, the condition in the if-statement will always be satisfied.
 
+##### Other confusing operators: `&&`, `||`, `&`, `|`
+
+| `CONDITION1 && CONDITION2` | Check that `CONDITION1` *and* `CONDITION2` are met          |
+| `CONDITION1 || CONDITION2` | Check that `CONDITION1` *or* `CONDITION2` (or both) are met |
+| `NUMBER1 & NUMBER2` | Bitwise comparison: `1` if bit in `NUMBER1` *and* bit in `NUMBER2` is 1, `0` otherwise          | 
+| `NUMBER1 | NUMBER2` | Bitwise comparison: `1` if bit in `NUMBER1` *or* bit in `NUMBER2` is 1 (or both), `0` otherwise | 
+
 ##### Checking whether a variable is between two values
 
 The following code does **not** do what is intended. Do you know why?
