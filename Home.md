@@ -55,6 +55,7 @@ if (x = 10)
 
 ##### Other confusing operators: `&&`, `||`, `&`, `|`
 
+|----------------------------|-------------------------------------------------------------|
 | `CONDITION1 && CONDITION2` | Check that `CONDITION1` *and* `CONDITION2` are met          |
 | `CONDITION1 || CONDITION2` | Check that `CONDITION1` *or* `CONDITION2` (or both) are met |
 | `NUMBER1 & NUMBER2` | Bitwise comparison: `1` if bit in `NUMBER1` *and* bit in `NUMBER2` is 1, `0` otherwise          | 
