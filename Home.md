@@ -1,6 +1,6 @@
 # The Big C++ FAQ
 
-Welcome to the TRÊS C++ wiki!
+Welcome to the TRES C++ wiki!
 
 This wiki contains:
 - Recommendations on how to get started: which IDE to use, how to automatically run and compile your code, etc.
