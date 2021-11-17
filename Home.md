@@ -55,6 +55,7 @@ if (x = 10)
 
 ##### Other confusing operators: `&&`, `||`, `&`, `|`
 
+| Code                       | Interpretation                                              | 
 |----------------------------|-------------------------------------------------------------|
 | `CONDITION1 && CONDITION2` | Check that `CONDITION1` *and* `CONDITION2` are met          |
 | `CONDITION1 || CONDITION2` | Check that `CONDITION1` *or* `CONDITION2` (or both) are met |
