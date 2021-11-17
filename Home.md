@@ -58,9 +58,9 @@ if (x = 10)
 | Code                       | Interpretation                                              | 
 |----------------------------|-------------------------------------------------------------|
 | `CONDITION1 && CONDITION2` | Check that `CONDITION1` *and* `CONDITION2` are met          |
-| `CONDITION1 || CONDITION2` | Check that `CONDITION1` *or* `CONDITION2` (or both) are met |
+| `CONDITION1 \|\| CONDITION2` | Check that `CONDITION1` *or* `CONDITION2` (or both) are met |
 | `NUMBER1 & NUMBER2` | Bitwise comparison: `1` if bit in `NUMBER1` *and* bit in `NUMBER2` is 1, `0` otherwise          | 
-| `NUMBER1 | NUMBER2` | Bitwise comparison: `1` if bit in `NUMBER1` *or* bit in `NUMBER2` is 1 (or both), `0` otherwise | 
+| `NUMBER1 \| NUMBER2` | Bitwise comparison: `1` if bit in `NUMBER1` *or* bit in `NUMBER2` is 1 (or both), `0` otherwise | 
 
 ##### Checking whether a variable is between two values
 
