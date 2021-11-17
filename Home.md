@@ -13,7 +13,7 @@ To write and develop your code, we recommend using the software Visual Studio Co
 
 To automatically run and compile your code, we recommend using yet again a cross-platform language called CMake. CMake will compile your library and executables in the blink of an eye, however complex your scheme is. All you need is a CMakeLists.txt file with the compiling instructions, and your code will be extremely portable! Anyone will be able to download and compile it from scratch, regardless of their OS or settings.
 
-To install both Visual Studio Code and CMake, head here.
+To install both Visual Studio Code and CMake, head [here](https://rugtres.github.io/programming4biologists/getting-started).
 
 ## Common mistakes to look out for when coding in C++
 
