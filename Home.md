@@ -21,4 +21,21 @@ To install both Visual Studio Code and CMake, head here.
 
 #### Trailing `;`
 
-Don't forget the trailing `;` at the end of your lines!
+Don't forget the trailing `;` at the end of your lines!  
+However, be careful to not add an extra `;` where it's not supposed to be. The following code snippet is **wrong**. Can you spot the error?
+
+```cpp
+if (x < 0) ;
+    std::cout << "This is true!";
+```
+
+> Answer: there shouldn't be a `;` after `if (true)`. Otherwise, the program will understand the statement as empty, and will go on to printing `This is true!` whether or not the condition is met!
+
+#### Using the `const` modifier
+
+Whenever you have a variable that does not change over time, it's best practice to make it a constant with the identifier `const`. For example, `const int x = 4;` will set `x` to `4`, which will ensure that you never accidentally modify it later on in your code. Be careful that you cannot declare a constant variable and *then* assign it a value! You must define the value at declaration time. For instance, this will **not** work:
+
+```cpp
+const int x;
+x = 4;
+```
